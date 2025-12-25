@@ -1,4 +1,4 @@
-package com.example.fms
+package com.jun.fmd
 
 import io.flutter.embedding.android.FlutterActivity
 
