@@ -257,13 +257,18 @@ class SavedLocationsView extends StatelessWidget {
                                                 ? "https://map.kakao.com/link/map/${spot.latitude},${spot.longitude}"
                                                 : "https://www.google.com/maps/search/?api=1&query=${spot.latitude},${spot.longitude}",
                                           );
-                                          if (await canLaunchUrl(url)) {
-                                            await launchUrl(
+                                          try {
+                                            if (!await launchUrl(
                                               url,
                                               mode: LaunchMode
                                                   .externalApplication,
-                                            );
-                                          } else {
+                                            )) {
+                                              throw Exception(
+                                                'Could not launch',
+                                              );
+                                            }
+                                          } catch (e) {
+                                            printDebug("지도 열기 실패: $e");
                                             if (context.mounted) {
                                               ScaffoldMessenger.of(
                                                 context,
