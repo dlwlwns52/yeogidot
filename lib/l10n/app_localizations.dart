@@ -109,7 +109,7 @@ abstract class AppLocalizations {
   /// No description provided for @hiddenSpot.
   ///
   /// In ko, this message translates to:
-  /// **'히든스팟'**
+  /// **'여기닷'**
   String get hiddenSpot;
 
   /// No description provided for @heroDescription.
@@ -145,7 +145,7 @@ abstract class AppLocalizations {
   /// No description provided for @mainGuide1.
   ///
   /// In ko, this message translates to:
-  /// **'• 산삼·낚시 등 나만의 히든 스팟을 저장하세요!'**
+  /// **'• 산삼·낚시 등 나만의 비밀 장소를 저장하세요!'**
   String get mainGuide1;
 
   /// No description provided for @mainGuide2.

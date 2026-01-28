@@ -12,7 +12,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get appTitle => 'FMD';
 
   @override
-  String get hiddenSpot => '히든스팟';
+  String get hiddenSpot => '여기닷';
 
   @override
   String get heroDescription => '비밀 장소를 저장하고 다시 찾아가요!';
@@ -30,7 +30,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get tipsTitle => '💡 사용 팁';
 
   @override
-  String get mainGuide1 => '• 산삼·낚시 등 나만의 히든 스팟을 저장하세요!';
+  String get mainGuide1 => '• 산삼·낚시 등 나만의 비밀 장소를 저장하세요!';
 
   @override
   String get mainGuide2 => '• 장소를 저장할 때 메모와 사진을 추가할 수 있습니다.';
