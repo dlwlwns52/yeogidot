@@ -1,7 +1,6 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:fms/Module/utils/logger.dart';
 import 'package:fms/compass/compass_viewmodel.dart';
 import 'package:fms/constants/app_colors.dart';
 import 'package:fms/Module/utils/swipe_back_detector.dart';

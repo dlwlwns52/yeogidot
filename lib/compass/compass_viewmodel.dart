@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_compass/flutter_compass.dart';
-import 'package:fms/Module/utils/logger.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:fms/Module/location/location_service.dart';
 
