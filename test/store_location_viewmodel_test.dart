@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:fms/StoreLocationViewmodel.dart';
+import 'package:fms/store_location_viewmodel.dart';
 import 'package:fms/Module/db/hive_model.dart';
 import 'mocks/fake_spot_service.dart';
 

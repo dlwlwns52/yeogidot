@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:fms/StoreLocationViewmodel.dart';
+import 'package:fms/store_location_viewmodel.dart';
 import 'package:fms/save_location/save_currentlocation_view.dart';
 import 'package:fms/constants/app_colors.dart';
 import 'package:flutter/services.dart'; // 햅틱용

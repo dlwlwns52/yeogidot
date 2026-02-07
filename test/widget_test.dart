@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fms/main.dart';
-import 'package:fms/StoreLocationViewmodel.dart';
+import 'package:fms/store_location_viewmodel.dart';
 import 'package:fms/Module/db/hive_service.dart';
 import 'package:fms/Module/db/hive_model.dart';
 import 'package:provider/provider.dart';

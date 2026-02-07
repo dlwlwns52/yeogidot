@@ -2,12 +2,11 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:fms/Module/db/hive_service.dart';
 import 'package:fms/Module/image/image.dart';
 import 'package:fms/Module/utils/logger.dart';
 import 'package:fms/Module/utils/snack_bar.dart';
 import 'package:fms/Module/utils/swipe_back_detector.dart';
-import 'package:fms/StoreLocationViewmodel.dart';
+import 'package:fms/store_location_viewmodel.dart';
 import 'package:fms/UIApplication/main_screen.dart';
 import 'package:fms/compass/compass_view.dart';
 import 'package:fms/constants/app_colors.dart';
@@ -22,8 +21,7 @@ class SavedLocationsView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ChangeNotifierProvider(
-      create: (_) =>
-          SavedLocationViewmodel(SpotService())..getCurrentPosition(),
+      create: (_) => SavedLocationViewmodel()..getCurrentPosition(),
       builder: (context, _) {
         final savedVM = context.watch<SavedLocationViewmodel>();
         return Scaffold(

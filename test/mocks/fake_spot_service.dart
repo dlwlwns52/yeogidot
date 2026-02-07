@@ -1,6 +1,5 @@
 import 'package:fms/Module/db/hive_service.dart';
 import 'package:fms/Module/db/hive_model.dart';
-import 'package:fms/Module/utils/logger.dart';
 
 class FakeSpotService implements SpotService {
   List<Spot> _spots = [];

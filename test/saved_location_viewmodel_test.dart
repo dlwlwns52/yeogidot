@@ -5,22 +5,16 @@ import 'package:fms/saved_location/saved_location_viewmodel.dart';
 import 'package:fms/Module/db/hive_model.dart';
 import 'package:fms/l10n/app_localizations.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
-import 'mocks/fake_spot_service.dart';
 import 'mocks/fake_location_service.dart';
 
 void main() {
-  late FakeSpotService fakeSpotService;
   late FakeLocationService fakeLocationService;
   late SavedLocationViewmodel viewModel;
 
   setUp(() {
-    fakeSpotService = FakeSpotService();
     fakeLocationService = FakeLocationService();
 
-    viewModel = SavedLocationViewmodel(
-      fakeSpotService,
-      locationService: fakeLocationService,
-    );
+    viewModel = SavedLocationViewmodel(locationService: fakeLocationService);
   });
 
   group('SavedLocationViewmodel Tests', () {
