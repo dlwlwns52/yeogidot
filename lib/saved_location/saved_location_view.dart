@@ -2,7 +2,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:fms/Module/db/hive_Service.dart';
+import 'package:fms/Module/db/hive_service.dart';
 import 'package:fms/Module/image/image.dart';
 import 'package:fms/Module/utils/logger.dart';
 import 'package:fms/Module/utils/snack_bar.dart';

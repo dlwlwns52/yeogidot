@@ -1,6 +1,6 @@
 import 'dart:io';
 import 'package:flutter/foundation.dart';
-import 'package:fms/Module/db/hive_Service.dart';
+import 'package:fms/Module/db/hive_service.dart';
 import 'package:fms/Module/db/hive_model.dart';
 import 'package:fms/Module/utils/logger.dart';
 
@@ -10,7 +10,13 @@ import 'package:fms/Module/location/location_service.dart';
 class SaveCurrentLocationViewModel extends ChangeNotifier {
   List<File> selectedImages = [];
   final SpotService _spotService;
-  SaveCurrentLocationViewModel(this._spotService);
+  final LocationService _locationService;
+
+  SaveCurrentLocationViewModel(
+    this._spotService, {
+    LocationService? locationService,
+  }) : _locationService = locationService ?? LocationService();
+
   bool isSaving = false;
 
   //MARK: 이미지들 저장
@@ -61,7 +67,7 @@ class SaveCurrentLocationViewModel extends ChangeNotifier {
           : selectedImages.map((file) => file.path).toList();
       final now = DateTime.now();
 
-      final position = await LocationService().getCurrentPosition();
+      final position = await _locationService.getCurrentPosition();
 
       final spot = Spot(
         placeName: placeText,

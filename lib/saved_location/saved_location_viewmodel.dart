@@ -1,7 +1,7 @@
 // import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:fms/Module/db/hive_Service.dart';
+import 'package:fms/Module/db/hive_service.dart';
 import 'package:fms/Module/db/hive_model.dart';
 import 'package:fms/Module/utils/logger.dart';
 import 'package:fms/l10n/app_localizations.dart';
@@ -12,15 +12,17 @@ import 'package:fms/Module/location/location_service.dart';
 
 class SavedLocationViewmodel extends ChangeNotifier {
   final SpotService _spotService;
+  final LocationService _locationService;
 
-  SavedLocationViewmodel(this._spotService);
+  SavedLocationViewmodel(this._spotService, {LocationService? locationService})
+    : _locationService = locationService ?? LocationService();
 
   Position? currentPosition;
 
   //MARK: 현재 위치 가져오기
   Future<void> getCurrentPosition() async {
     try {
-      currentPosition = await LocationService().getCurrentPosition();
+      currentPosition = await _locationService.getCurrentPosition();
       notifyListeners();
     } catch (e) {
       printDebug("위치 가져오기 실패: $e");

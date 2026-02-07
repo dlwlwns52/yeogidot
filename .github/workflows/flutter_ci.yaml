@@ -1,0 +1,30 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # FVM 설정에 맞는 Flutter 버전 설치
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.35.7' # .fvmrc에 명시된 버전
+          channel: 'stable'
+          cache: true # 캐싱을 통해 속도 향상
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze code
+        run: flutter analyze
+
+      - name: Run tests
+        run: flutter test
